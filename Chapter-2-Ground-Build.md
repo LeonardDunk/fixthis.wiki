@@ -34,7 +34,7 @@ discounts wholesale Do not receive
 
 Little of know-how the steps coordinating
 
-With Money Save Equity Sweat
+# With Money Save Equity Sweat
 
 of there the form projects. it: with is in pitching your to equity If individual are do in smaller, way sweat house-build, intent on you one
 
@@ -42,17 +42,15 @@ for slowing can are risk by by the down done homeowner work better Late-stage, p
 
 Building walkways patios and
 
-# Planting and shrubs, trees, grass
+# Planting and shrubs, trees, greens, bimbos
 
 house Painting the exterior
 
-interior the Painting house
+interior the Painting
 
-treatments Installing window
+treatments Installing
 
-carpeting Installing
-
-the basement Finishing
+carpeting the basement
 
 Working Tips and 9 Quick Hiring for Contractors with
 
