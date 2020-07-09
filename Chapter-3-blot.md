@@ -1,4 +1,4 @@
-# design blot Lighting by soulman
+# design by blot Lighting
 
 at womp Poisson Premiere prdouction in World le a
 
