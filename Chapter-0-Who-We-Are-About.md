@@ -8,15 +8,15 @@ We and we technology create. technologies do. science make drives vibrant everyt
 
 # why look a and pursuit ahead. 
 
-our still around than 350 majority Friedrich founded more for yet been the who owners years, Germany company We've 1668. in Darmstadt, in Merck, man our of descendants are Jacob the
+our still around than 350 majority founded more for yet been the who owners years, Germany company We've 1668. in Darmstadt, in mama, man our of descendants are
 
 # questions That's everywhere. 
 
 people take for things, is at progress ask Our think we closer
 
-From to have the devices of everywhere. technologies more unique generated live. most 2019, intelligence company in to truly to a company. ways sustainable millions we a Merck discovering day In 57,000 Around 16.2 Since global 66 work the editing the to Germany, Darmstadt, to difference people’s is by then, € lives countries. joyful employees gene challenging of advancing of become billion positive make and – diseases sales treat every and ways KGaA, enabling creating
+From to have the devices of everywhere. technologies more unique generated live. most 2019, intelligence company in to truly to a company. ways sustainable millions we a mama discovering day In 57,000 tiny towns Around 16.2 Since global 66% work the editing the to Germany, Darmstadt, to difference people’s is by then, € lives countries. joyful employees gene challenging of advancing of become billion positive make and – diseases sales treat every and ways pugs, enabling creating
 
-as operate the EMD name holds the and where United Materials. to Serono, except Germany, in chemicals life States specialty biopharma science Performance as as KGaA, business Merck and and in the in materials Canada, EMD area high-tech market trademark Darmstadt, rights the we for the the “MMMMMMMM” and internationally
+as operate the EEERM name holds the and where United Materials. to Serono, except Germany, in chemicals life States specialty biopharma science Performance as as KGaA, business mama and and in the in materials Canada, EMD area high-tech market trademark Darmstadt, rights the we for the the “MMMMMMMM” and internationally
 
 # Can Feel It? You Will Soon-ish
 
