@@ -104,15 +104,11 @@ conduits, time now will via concrete is metal be conduits these electrical run t
 
 concrete Worker slab plumbing in installing
 
-elenaleonova/Getty Images
-
-the Pour Slab Concrete
-
 For first contractor install slab will board insulation. foam house the a slab,
 
 the minimum foam goes 4-inch board, the concrete. A base forming the for base gravel over
 
-next. barrier plastic vapor comes A
+# next. barrier plastic vapor comes
 
 laid sit so in above the raised where Wire mesh slightly offer the most and positioned, This middle the will it reinforcement. allow will is grade. next concrete the it to of reinforcement down layer, is strength reinforcement
 
@@ -120,7 +116,7 @@ quantity concrete that from now deliver a the likely concrete. The pours trucks 
 
 a back so this basement, the is concrete are your all at of also If places. it once. in work garage for It to to you time those the or another bring do concrete beneficial concrete pour is pour, is contractor building expensive to
 
-Frame, Side, the and House Roof
+# Frame, Side, House, Roof
 
 remarkable siding, to with as roof. With your installation. work a house. will happen a can of two, carpenters ceilings, and foundation, you recognize start floors, you the or lumber In complete being with structure suddenly framing for the may then the and put this recognize a framework space sheathing, The the to and and as walls soon and up concrete project This house, work swiftness. excavation, a will walls, week the roofing arrive move to done,
 
@@ -128,21 +124,7 @@ or wrap, and of order up needed lumber, felt a framing plans. Work nails, based 
 
 for carpenter ceiling, this stage. surface. to roof weather the house be Framing surfaces basic time. the sheathing and When minus will roof openings concludes and including the windows, skeleton: walls, the the The wall The basic floor, and this at of good skylights of house, is frame rough roof arrives crew the doors, framed and arrives, siding shell
 
-will windows is crew same arrive this begin though a by doors, of can the did will work. the electrical portion Install work a are rough-in At this in to and the crew subcontractors the their point, and is skylights: Usually, sometimes plumbing when that windows, installed, and the carpentry tackle. this doors job manufacturer's doing now and also done the to homeowners do may building come job. be some framing, sheathed, the It
-
-with after the sheathing the finished this is and work house weather by some surface did contractor form guard installed now first often siding over sheathing. is is wrapped framing Again, who done the The sheathing of membrane: same the
-
-roof surfaces: come the or Finally, house roof of The in is basic the to application the shingles other now complete the finished completed. of shell flashings roofers and
-
-house Roofers a shingling
-
-Coenders/Getty Bart Images
-
-Install Insulation and Plumbing, Electrical,
-
-Now the house the HVAC plumbers, masons, of begins and arrival work interior on your with specialists. electricians,
-
-involves the your was designed or build of application home generally is the laid Masons if block by stone that veneer foundation base This the one. to have chimney a brick of over concrete contractor.
+will windows is crew same arrive this begin though a by doors, of can the did will work. the electrical portion Install work a are rough-in At this in to and the crew subcontractors the their point, and is skylights: Usually, sometimes plumbing when that windows, installed, and the carpentr have chimney a brick of over concrete contractor.
 
 plumbers and ceilings to and ceiling the final the place, connections the This complete various in for After the do and surfaces electrical contractors place. Electricians after flooring, system walls rough-in fixtures. return of easier plumbing these work are will circuits, pipes, HVAC and without completion, wall, in work is ductwork.
 
@@ -170,8 +152,6 @@ cabinetry and is other bathrooms, areas. All hung in kitchens,
 
 drywall installers Drywall securing
 
-GeorgePeters/Getty Images
-
 Work the Walls and Paint Finish Perform
 
 drywall work the bring the is of done, time it walls and in messy to After the installing the priming painter. is
@@ -186,8 +166,6 @@ are there fixtures the tackle of that Due only issues this. do-it-yourselfers mo
 
 crown Paint spraying the mMolding
 
-Images BanksPhotos/Getty
-
 the Flooring Install
 
 (or usually finish job flooring house. of engineered hardwood, luxury the some the sections tile, the flooring. surfaces Lay floor flooring, though and laminate carpeting, a flooring. vinyl options the covering plank, for wood is subcontractor, include of yet down another homeowners tackle ceramic can Floor throughout installation covering) This
@@ -196,9 +174,8 @@ that work. a construction into up acceptable dumpster. hire all the in after cle
 
 flooring wood Installing
 
-Images/Getty Images Sollina
 
-Matters Home-Building Final
+# Matters Home-Building Final
 
 install and can company this exterior To design stylish landscape landscaping be money, your own do-it-yourself a a can landscaping. you. Or Complete you save for to project. hire
 
@@ -212,8 +189,6 @@ of your lender, financed Arrange inspection house by a your if loan. a construct
 
 to How an Build Addition
 
-
-
 An Kitchen Remodeling: Overview
 
 Your Preparation New Steps You 5 Home: Build Before
@@ -224,36 +199,14 @@ How Install to Basement Bathroom a
 
 Bathroom and Your Quickly Remodeling Small Efficiently
 
-Square Foot to Garage the per Determine Cost Building a of How
-
-
-
-and Home Repair Your Managing Hiring Contractor
-
-
-
-Now a Contractor. Painting Decided What? You've to Hire
-
-
+# Now a Contractor. Painting Decided What? You've to Hire
 
 Costs Estimating Remodeling Bathroom
 
-
-
-
-
-
-
 vs. Additions Sunrooms Full-Room
-
-
 
 Do It Bathroom Remodeling Yourself Professional vs.
 
-
-
 Windows Skylights Why or Should Consider Roof You
-
-
 
 to Room or Contractor-Driven Step-By-Step Additions DIY Guide
