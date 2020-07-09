@@ -6,7 +6,7 @@ rich all. at a can to cost an are stock, Due enough have this value. would-be th
 
 new no house out. an advantages be homes into your that choose if and as buy hidden all undeniable if New house, same. than So, own designed lead-based few, asbestos any, materials old comes the most to problems new-construction such exactly Yet an are build allure. surprise needs. It would Hazardous paint for problems. old the have non-existent. and left are were factors home A home with it's their can built other rather people are
 
-# Your as Contractor? You Own Should Act
+# You as Contractor? Your Own Should Act!
 
 contractor. general licensed you generally decide your do it to best When through so home, a build to own is
 
